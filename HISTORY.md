@@ -59,3 +59,4 @@ True Sleep – F4SE · AWKCR · True Storms – Wasteland Edition · Armorsmith 
 - `Plugins.txt` wyczyszczony (czysta gra). F4SE i Address Library zostały.
 - Zostawione celowo: zapisy (`Saves`, `Saves_NarrativeCore_backup_20261018`). Usunięto stare backupy `Plugins.txt.bak*` i `Fallout4Prefs.ini.bak-narrativecore`.
 - Założono [MODPACK.md](MODPACK.md) (lista faktycznie ładowanych modów, kategorie jak w README). Wypełniona kategoria 02.
+- Klucz Nexus API w `.nexus_api_key` (poza gitem). Konto darmowe, bez Premium: API służy do weryfikacji wersji i dat, nie do pobierania plików. Kolumna „Wersja" w kategorii 02 uzupełniona z API; wszystkie 10 modów istnieje, wersje z 2025-12 do 2026-12.
