@@ -21,7 +21,7 @@ Tylko to, co jest wymagane przez mody z już wybranych kategorii. Reszta kategor
 | Status | Mod | Autor | Wersja | Uwagi |
 |---|---|---|---|---|
 | ✅ | [F4SE](https://www.nexusmods.com/fallout4/mods/42147) | F4SE Team | 0.7.9 | już zainstalowany (`f4se_1_11_240.dll`); uruchamiać przez `f4se_loader.exe` |
-| ✅ | [Address Library for F4SE Plugins](https://www.nexusmods.com/fallout4/mods/47327) | Ryan / Fudgyduff | | pliki `version-1-11-240-0.bin` już są w `Data\F4SE\Plugins`; wymagany przez Addictol |
+| ☐ | [Address Library for F4SE Plugins](https://www.nexusmods.com/fallout4/mods/47327) | Ryan / Fudgyduff | 1.11.240 (2026-08-22) | plik **„Address Library - All In One"** (MAIN); instalować przez MO2. Pliki `.bin` usunięte z folderu gry; wymagany przez Addictol i pluginy F4SE |
 
 ## 02 · Poprawki i stabilność
 

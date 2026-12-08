@@ -1,6 +1,6 @@
 # Setup Mod Organizer 2 pod Fallout 4
 
-Stan wyjściowy (2026-12-08): czysta gra 1.11.240, F4SE 0.7.9 i Address Library już w folderze gry, MO2 jeszcze niezainstalowany. Gra: `C:\Program Files (x86)\Steam\steamapps\common\Fallout 4`.
+Stan (2026-12-08): MO2 zainstalowany jako instancja portable w `C:ModdingMO2` (profil `Default`), czysta gra 1.11.240, F4SE 0.7.9 w folderze gry, Address Library do zainstalowania przez MO2. Gra: `C:Program Files (x86)SteamsteamappsmmonFallout 4`.
 
 ## 1. Instalacja
 
@@ -18,7 +18,7 @@ Stan wyjściowy (2026-12-08): czysta gra 1.11.240, F4SE 0.7.9 i Address Library 
 - Pliki rdzenia (`f4se_loader.exe`, `f4se_1_11_240.dll`) zostają w folderze gry (już tam są).
 - W MO2 dodać **executable**: `f4se_loader.exe` i **zawsze uruchamiać grę stąd**, nie z Steama ani z launchera.
 - Pluginy F4SE (DLL z modów) instalują się już jako zwykłe mody w MO2 (`mods\<nazwa>\F4SE\Plugins`).
-- Address Library: obecnie pliki `.bin` leżą w `Data\F4SE\Plugins` gry. Działa, ale dla porządku zainstalować je później jako mod w MO2 i usunąć z folderu gry.
+- Address Library: pliki `.bin` zostały usunięte z folderu gry (2026-12-08); instalować jako mod w MO2 (plik „All In One" 1.11.240).
 
 ## 4. Narzędzia
 
