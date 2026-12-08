@@ -2,11 +2,12 @@
 
 Lista modów, które **faktycznie ładuję do gry** (nie kandydatów; ci są w [categories/](categories/) i [YOUTUBER_COLLECTION.md](YOUTUBER_COLLECTION.md)). Służy do odtworzenia setupu na innym komputerze. Kategorie te same co w [README](README.md).
 
-Runtime gry: **1.11.240**, F4SE 0.7.9. Stan od 2026-12-08: czysta gra (NarrativeCore odłączony, patrz [HISTORY.md](HISTORY.md)).
+Runtime gry: **1.11.240**, F4SE 0.7.9. Stan od 2026-12-08: czysta gra (NarrativeCore odłączony, patrz [HISTORY.md](HISTORY.md)). Menedżer: Mod Organizer 2 (portable, `C:\Modding\MO2`, profil `Default`), patrz [docs/MO2_SETUP.md](docs/MO2_SETUP.md).
 
 ## Legenda
 
 - ☐ zaplanowany, jeszcze nie zainstalowany
+- 📦 zainstalowany w MO2 (potwierdzone w `mods\` i `modlist.txt`), jeszcze nietestowany w grze
 - ✅ zainstalowany i sprawdzony (gra startuje, brak crasha)
 - Kolejność w tabeli = proponowana kolejność instalacji i load order (wyżej = wcześniej).
 - Kolumna **Wersja** wypełniam przy instalacji (wersja pliku z Nexusa), żeby setup dało się odtworzyć 1:1.
@@ -20,28 +21,31 @@ Tylko to, co jest wymagane przez mody z już wybranych kategorii. Reszta kategor
 
 | Status | Mod | Autor | Wersja | Uwagi |
 |---|---|---|---|---|
-| ✅ | [F4SE](https://www.nexusmods.com/fallout4/mods/42147) | F4SE Team | 0.7.9 | już zainstalowany (`f4se_1_11_240.dll`); uruchamiać przez `f4se_loader.exe` |
-| ☐ | [Address Library for F4SE Plugins](https://www.nexusmods.com/fallout4/mods/47327) | Ryan / Fudgyduff | 1.11.240 (2026-08-22) | plik **„Address Library - All In One"** (MAIN); instalować przez MO2. Pliki `.bin` usunięte z folderu gry; wymagany przez Addictol i pluginy F4SE |
+| ✅ | [F4SE](https://www.nexusmods.com/fallout4/mods/42147) | F4SE Team | 0.7.9 | w folderze gry (`f4se_1_11_240.dll`); uruchamiać przez `f4se_loader.exe` z MO2 |
+| 📦 | [Address Library for F4SE Plugins](https://www.nexusmods.com/fallout4/mods/47327) | Ryan / Fudgyduff | 1.11.240 | plik „All In One"; wymagany przez Addictol i pluginy F4SE |
+| 📦 | [Dear Modding UI](https://www.nexusmods.com/fallout4/mods/108874) | Dear Modding | 0.2.5 | menu w grze (ImGui), dołożone razem z Addictol; plugin F4SE |
 
 ## 02 · Poprawki i stabilność
 
 Wybór: mody dobre same w sobie, każdy rozwiązuje osobny problem. Pominięte jako niesamodzielne lub nie-poprawki są wypisane niżej.
 
-| Status | Mod | Autor | Wersja (Nexus, 2026-12-08) | Uwagi |
+Kolejność = load order z MO2 (stan 2026-12-08). Plugin PRP to `PPF.esm` + `PRP.esp`.
+
+| Status | Mod | Autor | Wersja | Pliki / uwagi |
 |---|---|---|---|---|
-| ☐ | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/4598) | The Unofficial Patch Project Team | 2.2.2a (2026-08-18) | setki poprawek vanilla (skrypty, questy, AI); baza dla reszty. Plik: Main. Opcjonalny „Creations Bundle Patches" tylko jeśli używam Creations |
-| ☐ | [Previsibines Repair Pack (PRP)](https://www.nexusmods.com/fallout4/mods/46403) | BenRierimanu | 81.11 (2026-11-21) | plik **„Full (1.11.240)"**; precombined/previs: FPS i mniej crashy. Ładować po UFO4P, przed modami zmieniającymi świat. Nowsza gałąź „Snapshot" 83.2 jest testowa, nie brać |
-| ☐ | [Addictol](https://www.nexusmods.com/fallout4/mods/84214) | Dear Modding FO4, DoubleYouC | 1.8.0 (2026-11-02) | plik „Addictol 1.8.0" (+ osobno „Crash Logger", opcjonalny). Zastępuje Buffout 4, **nie łączyć** |
-| ☐ | [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798) | Antonix35 | 0.8.23 (2026-09-08) | fizyka niezależna od FPS; potrzebny powyżej 60 FPS. Plik: Main |
-| ☐ | [Sprint Stuttering Fix](https://www.nexusmods.com/fallout4/mods/47760) | AntoniX | 1.6 (2026-08-22) | drgania podczas sprintu |
-| ☐ | [Dialogue Freeze Fix - F4SE](https://www.nexusmods.com/fallout4/mods/105887) | tryname | 1.6.4 (2026-12-05) | zawieszanie dialogów; plugin F4SE |
-| ☐ | [Flutter Flicker Fixer For Foliage](https://www.nexusmods.com/fallout4/mods/79853) | DoubleYou | 2.0 (2026-04-13) | migotanie roślinności. Dwa pliki: **wersja „PRP"** (bo używam PRP) albo „Vanilla" |
-| ☐ | [This Made My Spline Stiff](https://www.nexusmods.com/fallout4/mods/98935) | DoubleYou | 1.0 (2025-12-06) | poprawka splajnów (kable, liny) |
-| ☐ | [Motion Vector Fixes](https://www.nexusmods.com/fallout4/mods/98544) | doodlum | 1.0.4 (2025-12-21) | ma sens tylko z TAA/DLSS/FSR; w razie wątpliwości pominąć. Plik: Main + Update |
-| ☐ | [Community Fixes Merged](https://www.nexusmods.com/fallout4/mods/74945) | The Community | 4.7.6 (2026-12-03) | zbiór drobnych poprawek (mesh bounds, cryo, projektyle, dźwięki), uzupełnia UFO4P. Sprawdzić w xEdit konflikty z UFO4P |
+| 📦 | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/4598) | The Unofficial Patch Project Team | 2.2.2a | Main. Wymaga wszystkich DLC (zainstalowane 2026-12-08). Baza dla reszty |
+| 📦 | [Previsibines Repair Pack (PRP)](https://www.nexusmods.com/fallout4/mods/46403) | BenRierimanu | 81.11 | „Full (1.11.240)". Ładować po UFO4P |
+| 📦 | [Community Fixes Merged](https://www.nexusmods.com/fallout4/mods/74945) | The Community | 4.7.6 | Main. Sprawdzić w xEdit konflikty z UFO4P |
+| 📦 | [Flutter Flicker Fixer For Foliage](https://www.nexusmods.com/fallout4/mods/79853) | DoubleYou | 2.0 | wersja PRP (`Flutter Flicker Fixer For Foliage.esp`) |
+| 📦 | [Addictol](https://www.nexusmods.com/fallout4/mods/84214) | Dear Modding FO4, DoubleYouC | 1.8.0 | „Addictol 1.8.0". Zastępuje Buffout 4, **nie łączyć**. Bez pluginu ESP (tylko DLL) |
+| 📦 | [High FPS Physics Fix](https://www.nexusmods.com/fallout4/mods/44798) | Antonix35 | 0.8.23 | Main; bez ESP |
+| 📦 | [Sprint Stuttering Fix](https://www.nexusmods.com/fallout4/mods/47760) | AntoniX | 1.6 | bez ESP |
+| 📦 | [Dialogue Freeze Fix - F4SE](https://www.nexusmods.com/fallout4/mods/105887) | tryname | 1.6.4 | plugin F4SE, bez ESP |
 
 **Pominięte z 02 (świadomie):**
 
+- This Made My Spline Stiff i Motion Vector Fixes: decyzja właściciela, nie instalować (Motion Vector Fixes i tak miał sens tylko z TAA/DLSS/FSR).
+- Insignificant Object Remover, Texture Optimization Project, Upscaling Custom, Weapon Debris Crash Fix, Buffout 4: powody jak niżej.
 - Weapon Debris Crash Fix: Addictol prawdopodobnie już to łata; dodać tylko, jeśli crash wystąpi.
 - Insignificant Object Remover: optymalizacja, nie poprawka błędu; wymaga dopasowania do PRP, więc nie na start.
 - Texture Optimization Project: kompresja tekstur, trafia do kategorii 10 (grafika), nie tutaj.
